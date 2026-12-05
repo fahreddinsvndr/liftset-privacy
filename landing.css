@@ -24,4 +24,5 @@ th{background:rgba(255,106,61,.12)}
 details{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 16px;margin:8px 0}
 summary{font-weight:600;cursor:pointer}
 footer{margin:56px 0 32px;font-size:14px;color:var(--muted);text-align:center}
-footer a{margin:0 8px}
+footer a{margin:0 8px;white-space:nowrap;display:inline-block}
+:lang(ko){word-break:keep-all}
